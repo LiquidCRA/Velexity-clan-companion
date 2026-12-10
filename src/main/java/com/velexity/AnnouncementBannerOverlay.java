@@ -14,7 +14,7 @@ import javax.inject.Inject;
 import net.runelite.api.Client;
 import net.runelite.api.GameState;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.widgets.ComponentID;
 import net.runelite.client.ui.FontManager;
 import net.runelite.client.ui.overlay.Overlay;
 import net.runelite.client.ui.overlay.OverlayLayer;
@@ -49,9 +49,9 @@ final class AnnouncementBannerOverlay extends Overlay {
         Rectangle anchor = null;
         boolean automatic = getPreferredLocation() == null && getPreferredPosition() == null;
         if (automatic) {
-            Widget chat = client.getWidget(WidgetInfo.CHATBOX_PARENT);
+            Widget chat = client.getWidget(ComponentID.CHATBOX_PARENT);
             if (chat == null || chat.isHidden() || chat.getBounds().height <= 0) {
-                chat = client.getWidget(WidgetInfo.CHATBOX_BUTTONS);
+                chat = client.getWidget(ComponentID.CHATBOX_BUTTONS);
             }
             if (chat == null || chat.isHidden()) return null;
             anchor = chat.getBounds();
