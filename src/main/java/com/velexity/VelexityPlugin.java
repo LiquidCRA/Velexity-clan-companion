@@ -30,7 +30,7 @@ import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.Response;
 
-@PluginDescriptor(name="Velexity", description="Public Velexity clan announcements", tags={"clan","events","announcements"}, enabledByDefault=false)
+@PluginDescriptor(name="Velexity", description="Public Velexity clan announcements", tags={"clan","events","announcements"})
 public class VelexityPlugin extends Plugin {
     private static final String URL="https://velexityosrs.com/api/runelite/announcements";
     @Inject private Client client;
